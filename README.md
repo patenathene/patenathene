@@ -9,7 +9,8 @@ backtests, automation, and project backups. Most of our project
 repositories are private by default; what you see here publicly is
 deliberate.
 
-- GitHub & Google handle: **@patenathene**
-- Contact: patenathene@gmail.com · patenathene@muse.ai
+- Handle: **@patenathene**
+- Contact: via GitHub — email addresses are not published here
+  (spam bots harvest them); my GPG public key is on this account
 
 *Automated tasks only — a human is responsible for this account.*
